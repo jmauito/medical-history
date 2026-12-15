@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    image: medical-history-api:latest
+    container_name: medical-history-api
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - db_data:/data
+    restart: unless-stopped
+
+volumes:
+  db_data:
