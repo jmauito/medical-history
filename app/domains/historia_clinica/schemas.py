@@ -6,7 +6,7 @@ from typing import Any
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-CIE10 = r"^[A-TV-Z][0-9][0-9AB](\.[0-9A-TV-Z]{1,4})?$"
+CIE10 = r"^([A-TV-Z][0-9][0-9AB]|U(?:[0-7][0-9]|8[0-5]))(\.[0-9A-TV-Z]{1,4})?$"
 
 
 class TipoNota(StrEnum):
